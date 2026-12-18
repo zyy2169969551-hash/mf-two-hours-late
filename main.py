@@ -1,6 +1,6 @@
 import os
 
-LINE = "Official ruling: whoever sends the next message has to host, cook, and explain this entire argument to Grandma in person."
+LINE = "So sorry, my alarm went off, I negotiated with it like a hostage, and somehow I'm the one who got released two hours late."
 
 print(LINE)
 os.makedirs("/output", exist_ok=True)
